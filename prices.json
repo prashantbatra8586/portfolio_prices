@@ -1,81 +1,81 @@
 {
-  "updatedAt": "2026-11-27T13:20:52.529885+00:00",
+  "updatedAt": "2026-11-30T14:44:55.618887+00:00",
   "prices": {
     "TCS.NS": {
-      "price": 2572.5,
-      "prevClose": 2640.3
+      "price": 2600.2,
+      "prevClose": 2572.5
     },
     "NIFTYBEES.NS": {
-      "price": 292.0,
-      "prevClose": 295.33
+      "price": 296.04,
+      "prevClose": 292.0
     },
     "ANANTRAJ.NS": {
-      "price": 447.25,
-      "prevClose": 446.35
+      "price": 447.15,
+      "prevClose": 447.25
     },
     "AZAD.NS": {
-      "price": 2405.6,
-      "prevClose": 2326.4
+      "price": 2439.6,
+      "prevClose": 2405.6
     },
     "IDEAFORGE.NS": {
-      "price": 789.2,
-      "prevClose": 731.15
+      "price": 827.65,
+      "prevClose": 789.2
     },
     "LAXMIDENTL.NS": {
-      "price": 192.91,
-      "prevClose": 191.86
+      "price": 189.13,
+      "prevClose": 192.91
     },
     "MAZDOCK.NS": {
-      "price": 1890.0,
-      "prevClose": 1817.0
+      "price": 1930.0,
+      "prevClose": 1890.0
     },
     "MOSCHIP.NS": {
-      "price": 160.16,
-      "prevClose": 159.66
+      "price": 160.79,
+      "prevClose": 160.16
     },
     "PGEL.NS": {
-      "price": 571.0,
-      "prevClose": 567.25
+      "price": 569.0,
+      "prevClose": 571.0
     },
     "SAGILITY.NS": {
-      "price": 46.61,
-      "prevClose": 46.6
+      "price": 45.75,
+      "prevClose": 46.61
     },
     "TATAGOLD.NS": {
-      "price": 12.22,
-      "prevClose": 11.9
+      "price": 12.08,
+      "prevClose": 12.22
     },
     "ANTHEM.NS": {
-      "price": 984.15,
-      "prevClose": 975.5
+      "price": 1020.65,
+      "prevClose": 984.15
     },
     "BLSE.NS": {
-      "price": 150.01,
-      "prevClose": 145.7
+      "price": 152.18,
+      "prevClose": 150.01
     },
     "CDSL.NS": {
-      "price": 1453.0,
-      "prevClose": 1441.0
+      "price": 1478.0,
+      "prevClose": 1453.0
     },
     "CESC.NS": {
-      "price": 127.39,
-      "prevClose": 125.7
+      "price": 126.67,
+      "prevClose": 127.39
     },
     "HDBFS.NS": {
-      "price": 550.5,
-      "prevClose": 551.7
+      "price": 541.75,
+      "prevClose": 550.5
     },
     "IRFC.NS": {
-      "price": 82.25,
-      "prevClose": 82.3
+      "price": 82.88,
+      "prevClose": 82.25
     },
     "IRB.NS": {
-      "price": 17.3,
-      "prevClose": 17.31
+      "price": 17.13,
+      "prevClose": 17.3
     },
     "J": {
-      "price": 145.49,
-      "prevClose": 151.98
+      "price": 148.0,
+      "prevClose": 146.61
     }
   }
 }
