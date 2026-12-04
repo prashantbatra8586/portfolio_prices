@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-04T04:54:42.953567+00:00",
+  "updatedAt": "2026-12-04T13:58:20.393674+00:00",
   "prices": {
     "TCS.NS": {
-      "price": 2547.0,
+      "price": 2546.0,
       "prevClose": 2500.0
     },
     "NIFTYBEES.NS": {
-      "price": 293.41,
+      "price": 293.94,
       "prevClose": 292.68
     },
     "ANANTRAJ.NS": {
-      "price": 445.95,
+      "price": 447.8,
       "prevClose": 447.9
     },
     "AZAD.NS": {
-      "price": 2620.7,
+      "price": 2602.5,
       "prevClose": 2590.9
     },
     "IDEAFORGE.NS": {
-      "price": 924.6,
+      "price": 892.95,
       "prevClose": 880.15
     },
     "LAXMIDENTL.NS": {
-      "price": 186.73,
+      "price": 187.72,
       "prevClose": 186.13
     },
     "MAZDOCK.NS": {
-      "price": 1962.8,
+      "price": 1935.0,
       "prevClose": 1946.0
     },
     "MOSCHIP.NS": {
-      "price": 167.18,
+      "price": 167.01,
       "prevClose": 170.87
     },
     "PGEL.NS": {
-      "price": 567.15,
+      "price": 568.4,
       "prevClose": 569.0
     },
     "SAGILITY.NS": {
-      "price": 43.9,
+      "price": 45.1,
       "prevClose": 43.99
     },
     "TATAGOLD.NS": {
-      "price": 12.17,
+      "price": 12.1,
       "prevClose": 12.21
     },
     "ANTHEM.NS": {
-      "price": 1024.0,
+      "price": 1042.4,
       "prevClose": 1021.1
     },
     "BLSE.NS": {
-      "price": 149.4,
+      "price": 147.66,
       "prevClose": 147.35
     },
     "CDSL.NS": {
-      "price": 1408.3,
+      "price": 1434.0,
       "prevClose": 1430.3
     },
     "CESC.NS": {
-      "price": 122.94,
+      "price": 124.55,
       "prevClose": 124.48
     },
     "HDBFS.NS": {
-      "price": 513.75,
+      "price": 511.45,
       "prevClose": 515.15
     },
     "IRFC.NS": {
-      "price": 79.46,
+      "price": 79.57,
       "prevClose": 79.55
     },
     "IRB.NS": {
-      "price": 16.65,
+      "price": 16.77,
       "prevClose": 16.72
     },
     "J": {
